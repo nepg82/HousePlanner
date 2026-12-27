@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HousePlanner</title><link rel="manifest" href="manifest.json"><link rel="icon" href="app-icons/app-icon-192.png"><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="plan" hidden></canvas>
+<aside><h1>HousePlanner</h1>
+<p>Arrow keys look around, or click the view to look with the mouse. WASD moves, Shift hurries, F toggles flying (Space up, C down), Esc frees the mouse.</p>
+<button id="mode">Edit floor plan</button>
+<div id="plan-tools" hidden></div>
+<div><button data-go="out">Outside</button><button data-go="living">Living room</button><button data-go="master">Master bedroom</button></div>
+<div id="controls"></div>
+<button id="export">Export layout</button><label>Import layout <input type="file" id="import" accept=".json"></label>
+<button id="build" title="Clear the app cache and reload from the server"></button></aside>
+<script src="version.js"></script><script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" crossorigin="anonymous"></script><script src="app.js"></script><script src="plan.js"></script></body></html>
